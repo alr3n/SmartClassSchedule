@@ -130,4 +130,4 @@ This project is open source.
 
 Developers: 
 Grampon, Alren
-Delagado, Angel
+| Delagado, Angel
